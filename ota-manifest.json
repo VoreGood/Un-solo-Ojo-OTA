@@ -1,15 +1,16 @@
 {
-  "version": "0.2.0",
-  "minNativeVersion": "0.1.0",
-  "bundleUrl": "https://github.com/VoreGood/Un-solo-Ojo-OTA/releases/download/v0.2.0/ota-bundle.zip",
-  "apkUrl": "https://github.com/VoreGood/Un-solo-Ojo-OTA/releases/download/v0.2.0/un-solo-ojo-release-signed.apk",
-  "publishedAt": "2026-12-04T06:37:12.391Z",
+  "version": "0.2.1",
+  "minNativeVersion": "0.2.1",
+  "bundleUrl": "https://github.com/VoreGood/Un-solo-Ojo-OTA/releases/download/v0.2.1/ota-bundle.zip",
+  "checksum": "7be2cc9aed9bef2cc0630ad2a96bf2e2f57b74833bb74f35ab86585683821c98",
+  "apkUrl": "https://github.com/VoreGood/Un-solo-Ojo-OTA/releases/download/v0.2.1/un-solo-ojo-release-signed.apk",
+  "publishedAt": "2026-12-04T23:31:52.435Z",
   "title": {
-    "es": "Actualización v0.2.0 · Memoria del umbral y motor musical",
-    "en": "Update v0.2.0 · Threshold memory & audio engine"
+    "es": "Actualización v0.2.1 · Memoria del umbral, audio y parche OTA",
+    "en": "Update v0.2.1 · Threshold memory, audio & OTA checksum fix"
   },
   "notes": {
-    "es": "ParryZen-OS ahora varía sus diálogos en el prólogo y recuerda si abandonaste por miedo o por ser menor de edad. Se corrigió el bloqueo de Continuar tras la verificación de edad, se renovó el motor musical de los menús con cuatro pistas y se pulió la traducción español-inglés.",
-    "en": "ParryZen-OS now varies prologue dialogues per run and remembers if you stepped away out of fear or underage verification. Fixed Continue bypassing the age check, upgraded the four-track menu music engine with seamless resume, and polished Spanish-English translations."
+    "es": "Se reparó la verificación SHA-256 del sistema OTA para las próximas actualizaciones dentro de la app. Además incluye las variantes de ParryZen-OS en el prólogo, memoria entre partidas (miedo y menor de edad), corrección de Continuar tras verificar edad, motor musical de menús con cuatro pistas y traducción pulida.",
+    "en": "Fixed SHA-256 checksum verification for in-app OTA updates going forward. Also includes ParryZen-OS prologue dialogue variants, cross-run memory (fear & underage), fixed Continue after age verification, upgraded four-track menu audio engine, and polished translations."
   }
 }
