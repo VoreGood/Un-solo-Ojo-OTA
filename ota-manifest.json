@@ -2,9 +2,9 @@
   "version": "0.2.1",
   "minNativeVersion": "0.2.1",
   "bundleUrl": "https://github.com/VoreGood/Un-solo-Ojo-OTA/releases/download/v0.2.1/ota-bundle.zip",
-  "checksum": "1ec3f1b5b0bf9e7589200bf0e86225f50555905d28c5248751e2367c2a8281d1",
+  "checksum": "56cd6bec0e4b4f410869263bb707bcaae4ddb55da39b15fa93d748f4a1740c8c",
   "apkUrl": "https://github.com/VoreGood/Un-solo-Ojo-OTA/releases/download/v0.2.1/un-solo-ojo-release-signed.apk",
-  "publishedAt": "2026-12-11T02:45:37.923Z",
+  "publishedAt": "2026-12-11T03:40:05.543Z",
   "title": {
     "es": "Actualización v0.2.1 · Memoria del umbral, audio y parche OTA",
     "en": "Update v0.2.1 · Threshold memory, audio & OTA checksum fix"
